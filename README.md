@@ -15,8 +15,10 @@ Call example (after app starts):
 curl "http://localhost:5000/api/beststoriesdetails?n=5"
 ```
 
-```browser (copy the link)
- "http://localhost:5000/api/beststoriesdetails?n=5"
+Browser (copy and paste url):
+
+```bash
+"http://localhost:5000/api/beststoriesdetails?n=5"
 ```
 
 ## Future Enhancements or Changes
