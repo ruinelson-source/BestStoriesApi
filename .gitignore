@@ -1,0 +1,6 @@
+*.sln
+**.vs
+**.bak
+**Directory.Build.props
+**/obj/
+**/bin/
